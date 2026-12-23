@@ -1,7 +1,7 @@
 {
-  "versionCode": 15,
-  "versionName": "3.3",
-  "notes": "Plus de deuxième icône en haut : seulement le score.",
-  "apk": "apk/esport-live-3.3.apk",
-  "sha256": "f9211a5b176c643a93cb9176b619457fabb2a9c359ca88cd1a4e39710c62cab1"
+  "versionCode": 16,
+  "versionName": "3.4",
+  "notes": "Suivre une compétition en collant son lien Liquipedia (page « Compétitions »).",
+  "apk": "apk/esport-live-3.4.apk",
+  "sha256": "310f6ab676a17e5373e28cdbdd786430a9d65ae292b0e7f6c92ac195c2a2f3f3"
 }
