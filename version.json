@@ -1,7 +1,7 @@
 {
-  "versionCode": 14,
-  "versionName": "3.2",
-  "notes": "Le beau tableau des stats revient dans une deuxième notif. Stats CoD avec un code. Style au choix.",
-  "apk": "apk/esport-live-3.2.apk",
-  "sha256": "c43ed753bdd296ecab61510f72730bb0fb4c7c96b509dbacd4b94f9ce8a14ed8"
+  "versionCode": 15,
+  "versionName": "3.3",
+  "notes": "Plus de deuxième icône en haut : seulement le score.",
+  "apk": "apk/esport-live-3.3.apk",
+  "sha256": "f9211a5b176c643a93cb9176b619457fabb2a9c359ca88cd1a4e39710c62cab1"
 }
