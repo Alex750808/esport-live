@@ -1,7 +1,7 @@
 {
-  "versionCode": 13,
-  "versionName": "3.1",
-  "notes": "Une seule notif : score, timeline des rounds et stats des joueurs (Valorant).",
-  "apk": "apk/esport-live-3.1.apk",
-  "sha256": "28c34a9fd77364727ee3556d6cf3acde8d95496c6f021b6ff9e67d87ac86207f"
+  "versionCode": 14,
+  "versionName": "3.2",
+  "notes": "Le beau tableau des stats revient dans une deuxième notif. Stats CoD avec un code. Style au choix.",
+  "apk": "apk/esport-live-3.2.apk",
+  "sha256": "c43ed753bdd296ecab61510f72730bb0fb4c7c96b509dbacd4b94f9ce8a14ed8"
 }
