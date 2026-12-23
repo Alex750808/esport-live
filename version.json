@@ -1,7 +1,7 @@
 {
-  "versionCode": 5,
-  "versionName": "2.3",
-  "notes": "Le score s'affiche dans la barre tout en haut. Nouveau bouton Diagnostic.",
-  "apk": "apk/esport-live-2.3.apk",
-  "sha256": "9f340c2e24fd1147c4b3118721e442da4d49a491c70cbc54bda4b97168067bff"
+  "versionCode": 6,
+  "versionName": "2.4",
+  "notes": "Pastille du haut : logo, équipes, score du match et score de la map.",
+  "apk": "apk/esport-live-2.4.apk",
+  "sha256": "21b9e6854353931cea072b58d4544981141f57842adf95cc344cdacf3602705f"
 }
