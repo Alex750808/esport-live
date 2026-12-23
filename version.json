@@ -1,7 +1,7 @@
 {
-  "versionCode": 9,
-  "versionName": "2.7",
-  "notes": "Pastille du haut avec les deux logos, et trois styles au choix (bouton « Style de la pastille »).",
-  "apk": "apk/esport-live-2.7.apk",
-  "sha256": "6543f5c8f37c6e11f7fffd6e56c5aeac7947f638681d7f461d25584fa2db6b52"
+  "versionCode": 10,
+  "versionName": "2.8",
+  "notes": "Pastille du haut : score du BO et de la map de chaque côté des noms.",
+  "apk": "apk/esport-live-2.8.apk",
+  "sha256": "4b2cfe500e718bf3996e12f7b78417af9a8241e5626a4f304d2986ecc16db292"
 }
