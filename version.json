@@ -1,7 +1,7 @@
 {
-  "versionCode": 11,
-  "versionName": "2.9",
-  "notes": "Pastille du haut : le BO aux deux bouts, la map entre les deux noms.",
-  "apk": "apk/esport-live-2.9.apk",
-  "sha256": "26787f1814b2692c54d25ac08c482f354ad46078a5169993f97494fba7b9f7ba"
+  "versionCode": 12,
+  "versionName": "3.0",
+  "notes": "Valorant : une deuxième notif avec la timeline des rounds et les stats des joueurs.",
+  "apk": "apk/esport-live-3.0.apk",
+  "sha256": "0f2532cfd2af54a31e13e132152b83a4bb8535b3e0d8ca6b83557019f04cba58"
 }
