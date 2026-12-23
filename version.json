@@ -1,7 +1,7 @@
 {
-  "versionCode": 10,
-  "versionName": "2.8",
-  "notes": "Pastille du haut : score du BO et de la map de chaque côté des noms.",
-  "apk": "apk/esport-live-2.8.apk",
-  "sha256": "4b2cfe500e718bf3996e12f7b78417af9a8241e5626a4f304d2986ecc16db292"
+  "versionCode": 11,
+  "versionName": "2.9",
+  "notes": "Pastille du haut : le BO aux deux bouts, la map entre les deux noms.",
+  "apk": "apk/esport-live-2.9.apk",
+  "sha256": "26787f1814b2692c54d25ac08c482f354ad46078a5169993f97494fba7b9f7ba"
 }
