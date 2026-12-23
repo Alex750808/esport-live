@@ -1,7 +1,7 @@
 {
-  "versionCode": 8,
-  "versionName": "2.6",
-  "notes": "Pastille du haut : le score de la map ne doit plus être coupé.",
-  "apk": "apk/esport-live-2.6.apk",
-  "sha256": "aa004b3592c6d72d9a71c6e99aff28a02b9b663590ae0556ac3a3c52396dc5af"
+  "versionCode": 9,
+  "versionName": "2.7",
+  "notes": "Pastille du haut avec les deux logos, et trois styles au choix (bouton « Style de la pastille »).",
+  "apk": "apk/esport-live-2.7.apk",
+  "sha256": "6543f5c8f37c6e11f7fffd6e56c5aeac7947f638681d7f461d25584fa2db6b52"
 }
